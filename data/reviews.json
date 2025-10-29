@@ -1,0 +1,54 @@
+{
+  "google_rating": "4.4/5",
+  "total_reviews": "44+",
+  "neotaste_rating": "5.0/5",
+  "neotaste_reviews": "163",
+  "last_updated": "2025-10-24",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "Don't remember the last time having such a good cappuccino. The coffee is rich and smooth with amazing flavor.",
+      "date": "October 2024",
+      "source": "Google Reviews"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Personal freundlich & der Kaffee schmeckt! The warm atmosphere makes you feel relaxed and have a nice time.",
+      "date": "October 2024",
+      "source": "Google Reviews"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "WiFi is super reliable, with many outlets to use. Great vegan options available. Perfect place to work!",
+      "date": "2024",
+      "source": "Customer Reviews"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 5,
+      "text": "Cozy interior adorned with local art and comfortable seating options. The staff is knowledgeable and offers prompt service.",
+      "date": "2024",
+      "source": "NeoTaste"
+    },
+    {
+      "author": "Visitor",
+      "rating": 4,
+      "text": "Great coffee and homemade cakes freshly baked daily. The bagels are delicious! Prices are reasonable for the quality.",
+      "date": "2024",
+      "source": "Restaurant Reviews"
+    }
+  ],
+  "highlights": [
+    "Excellent cappuccino and espresso",
+    "Freshly baked homemade cakes",
+    "Cozy atmosphere with local art",
+    "Work-friendly with reliable WiFi",
+    "Vegan and vegetarian options",
+    "Family-friendly with children's corner",
+    "Outdoor seating available",
+    "Reasonable prices"
+  ]
+}

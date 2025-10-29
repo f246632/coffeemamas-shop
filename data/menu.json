@@ -1,0 +1,103 @@
+{
+  "cafe_name": "Coffeemamas Shop",
+  "price_range": "€1-10 per person",
+  "menu_categories": {
+    "hot_drinks": {
+      "name": "Hot Beverages",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Freshly roasted, rich and smooth",
+          "price": "€2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Creamy espresso with steamed milk",
+          "price": "€3.50"
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with milk, served in large colorful cups",
+          "price": "€3.80"
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Freshly brewed",
+          "price": "€2.80"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Black, green, herbal varieties",
+          "price": "€2.50"
+        }
+      ]
+    },
+    "cold_drinks": {
+      "name": "Cold Beverages",
+      "items": [
+        {
+          "name": "Frappé",
+          "description": "Iced coffee drink",
+          "price": "€4.20"
+        }
+      ]
+    },
+    "food": {
+      "name": "Food",
+      "items": [
+        {
+          "name": "Bagels",
+          "description": "Fresh bagels with various toppings, including vegan options",
+          "price": "€4.50 - €6.50"
+        },
+        {
+          "name": "Sandwiches",
+          "description": "Homemade sandwiches with vegan options",
+          "price": "€5.00 - €7.00"
+        },
+        {
+          "name": "Croissants",
+          "description": "Fresh baked croissants",
+          "price": "€2.50"
+        },
+        {
+          "name": "Müsli",
+          "description": "Healthy breakfast bowl",
+          "price": "€5.50"
+        },
+        {
+          "name": "Homemade Cakes",
+          "description": "Freshly baked daily, including vegan options",
+          "price": "€3.50 - €4.50"
+        }
+      ]
+    },
+    "extras": {
+      "name": "Extras",
+      "items": [
+        {
+          "name": "Almond Milk",
+          "description": "Plant-based milk alternative",
+          "price": "+€0.50"
+        },
+        {
+          "name": "Complimentary Biscuit",
+          "description": "Served with all drinks",
+          "price": "Free"
+        }
+      ]
+    }
+  },
+  "special_features": [
+    "All drinks served in large and colorful cups",
+    "Complimentary biscuit with every drink",
+    "Vegan options available for all categories",
+    "Freshly roasted coffee",
+    "Homemade cakes baked daily"
+  ],
+  "opening_hours": {
+    "monday_friday": "8:00 - 19:00",
+    "saturday_sunday": "9:00 - 19:00",
+    "aperitivo": "Thursday - Saturday: 16:00 - 19:00"
+  }
+}
